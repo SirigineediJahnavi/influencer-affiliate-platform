@@ -1,0 +1,11 @@
+{
+  "name": "influencer-affiliate-platform",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "dev:ai": "cd ai-service && python -m uvicorn main:app --reload --port 8000"
+  }
+}
